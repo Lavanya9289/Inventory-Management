@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "An ergonomic office chair in a modern office setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1612372606404-0ab33e7187ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NTk3NDI2ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "2",
+      "description": "A sleek wireless mechanical keyboard on a desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1558050032-160f36233a07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWNoYW5pY2FsJTIwa2V5Ym9hcmR8ZW58MHx8fHwxNzU5NzUzODE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical keyboard"
+    },
+    {
+      "id": "3",
+      "description": "A high-resolution 4K monitor displaying vibrant colors.",
+      "imageUrl": "https://picsum.photos/seed/3/600/600",
+      "imageHint": "computer monitor"
+    },
+    {
+      "id": "4",
+      "description": "A minimalist designer desk lamp.",
+      "imageUrl": "https://picsum.photos/seed/4/600/600",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "5",
+      "description": "A classic leather-bound journal with a pen.",
+      "imageUrl": "https://images.unsplash.com/photo-1612907527100-f02bb2b26b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVhdGhlciUyMGpvdXJuYWx8ZW58MHx8fHwxNzU5NzMzNzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather journal"
+    },
+    {
+      "id": "6",
+      "description": "A futuristic smart water bottle.",
+      "imageUrl": "https://picsum.photos/seed/6/600/600",
+      "imageHint": "smart bottle"
+    },
+    {
+      "id": "7",
+      "description": "Over-ear noise-cancelling headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1545127398-14699f92334b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFkcGhvbmVzfGVufDB8fHx8MTc1OTczNzIyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    }
+  ]
 }
